@@ -106,5 +106,5 @@ cd praisebook
 - This project is released under the MIT License.
 
 ## 🙏 Purpose
--PraiseBook aims to bring simplicity and spiritual focus to worship gatherings and personal devotion. By combining technology with faith-driven content, it serves as a reliable companion for worshippers anytime, anywhere.
+- PraiseBook aims to bring simplicity and spiritual focus to worship gatherings and personal devotion. By combining technology with faith-driven content, it serves as a reliable companion for worshippers anytime, anywhere.
 
